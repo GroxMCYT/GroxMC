@@ -12,7 +12,7 @@
 
 $\textcolor{#6F8B2C}{\text{꒰ ♡ ꒱  ──୨୧──  ⋆౨ৎ˚⟡˖}}$
 $\textcolor{#8B2C6C}{\text{Gatita}}$
-$\textcolor{#6F8B2C}{\text{forx INT,,}}$
+$\textcolor{#6F8B2C}{\text{frox INT,,}}$
 $\textcolor{#8B2C6C}{\text{cudcomf}}$
 $\textcolor{#6F8B2C}{\text{enc}}$
 $\textcolor{#8B2C6C}{\text{int}}$
