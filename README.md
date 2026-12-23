@@ -9,7 +9,15 @@
 
 ---
 
-wip
+
+$\textcolor{#6F8B2C}{\text{꒰ ♡ ꒱  ──୨୧──  ⋆౨ৎ˚⟡˖}}$
+$\textcolor{#8B2C6C}{\text{call}}$
+$\textcolor{#6F8B2C}{\text{Gatita}}$
+$\textcolor{#8B2C6C}{\text{cudcomf}}$
+$\textcolor{#6F8B2C}{\text{enc}}$
+$\textcolor{#8B2C6C}{\text{int}}$
+$\textcolor{#6F8B2C}{\text{always}}$
+$\textcolor{#8B2C6C}{\text{꒰ ♡ ꒱  ──୨୧──  ⋆౨ৎ˚⟡˖}}$
 
 ---
 
